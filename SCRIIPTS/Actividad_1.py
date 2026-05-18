@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
-# Leer archivos con usecols
+# Leer archivos con usecols, para cargar solo las columnas necesarias
 ventas = pd.read_csv("ventas.csv", usecols=["id_venta", "producto", "total"])
 clientes = pd.read_csv("cliente.csv", usecols=["id_cliente", "salario"])
 
